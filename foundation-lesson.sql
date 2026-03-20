@@ -22,6 +22,7 @@ SELECT
 	, Tariff
 	, Ward
 	, Hospital
+    , AdmittedDate 
 FROM
 	PatientStay;
 
@@ -207,5 +208,5 @@ SELECT
 	, h.HospitalSize
 FROM
 	PatientStay ps
-JOIN DimHospital h ON
+INNER JOIN DimHospital h ON
 	ps.Hospital = h.Hospital;
